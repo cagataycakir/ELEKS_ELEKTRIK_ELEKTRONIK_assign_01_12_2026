@@ -6,4 +6,5 @@
 *.md text eol=lf
 Makefile text eol=lf
 *.pdf binary
+*.png binary
 *.bin binary

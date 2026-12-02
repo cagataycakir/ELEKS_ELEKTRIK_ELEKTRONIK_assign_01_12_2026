@@ -73,6 +73,7 @@ Hem STM32 hedefinde hem de yerel bilgisayarda (host PC) birebir derlenip çalı�
       implementation/Core/Src/sensor_sim.c \
       implementation/tests/test_runner.c -o /tmp/sim_test && /tmp/sim_test
   ```
+  ![Örnek Test Çıktısı](docs/test_output.png)
 - **STM32 derleme ve bellek kullanımı** (`arm-none-eabi-gcc` gerektirir):
   ```bash
   cd implementation && make

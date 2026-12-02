@@ -73,6 +73,7 @@ Portable STM32 HAL fire-detection firmware with a HAL-free core state machine an
       implementation/Core/Src/sensor_sim.c \
       implementation/tests/test_runner.c -o /tmp/sim_test && /tmp/sim_test
   ```
+  ![Example Test Run Output](docs/test_output.png)
 - **STM32 build & memory usage** (requires `arm-none-eabi-gcc`):
   ```bash
   cd implementation && make
