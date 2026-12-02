@@ -1,0 +1,36 @@
+# Build artifacts
+build/
+Debug/
+Release/
+*.o
+*.d
+*.su
+*.lst
+*.map
+*.elf
+*.hex
+*.bin
+*.axf
+
+# Native host test binaries
+sim_test
+tests/sim_test
+*.out
+
+# STM32CubeMX local metadata
+.mxproject
+*.ioc.bak
+
+# IDE & editor files
+.vscode/
+.idea/
+.settings/
+.cproject
+.project
+*.launch
+*.swp
+*~
+
+# OS clutter
+.DS_Store
+Thumbs.db

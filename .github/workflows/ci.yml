@@ -1,0 +1,20 @@
+name: Native Simulation Tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Build and run native fire detector tests
+        run: |
+          gcc -Wall -Wextra -Werror -ICore/Inc \
+            Core/Src/fire_detector.c \
+            Core/Src/sensor_sim.c \
+            tests/test_runner.c -o /tmp/sim_test
+          /tmp/sim_test
